@@ -1,0 +1,1 @@
+inspect log convert ./logs/2025-03-29T11-56-24+08-00_agent-benchmark_bhaMJjRAHhgarCoCWqd2DL.eval --to json --output-dir ./logs
